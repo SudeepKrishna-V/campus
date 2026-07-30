@@ -1,0 +1,26 @@
+sl_no,gender,ssc_p,ssc_b,hsc_p,hsc_b,hsc_s,degree_p,degree_t,workex,etest_p,specialisation,mba_p,status,salary
+1,M,67.00,Others,91.00,Others,Commerce,58.00,Sci&Tech,No,55.0,Mkt&HR,58.80,Placed,270000
+2,M,79.33,Central,78.33,Others,Science,77.48,Sci&Tech,Yes,86.5,Mkt&Fin,66.28,Placed,200000
+3,M,65.00,Central,68.00,Central,Arts,64.00,Comm&Mgmt,No,75.0,Mkt&Fin,57.80,Placed,250000
+4,M,56.00,Central,52.00,Central,Science,52.00,Sci&Tech,No,66.0,Mkt&HR,59.43,Not Placed,0
+5,M,85.80,Central,73.60,Central,Commerce,73.30,Comm&Mgmt,No,96.8,Mkt&Fin,55.50,Placed,425000
+6,M,55.00,Others,49.80,Others,Science,67.25,Sci&Tech,Yes,55.0,Mkt&Fin,51.58,Not Placed,0
+7,F,86.00,Others,66.00,Others,Commerce,64.00,Comm&Mgmt,No,60.0,Mkt&Fin,53.29,Not Placed,0
+8,M,82.00,Central,64.00,Central,Science,66.00,Sci&Tech,Yes,67.0,Mkt&Fin,62.14,Placed,252000
+9,M,73.00,Central,79.00,Central,Commerce,72.00,Comm&Mgmt,No,91.3,Mkt&Fin,61.29,Placed,231000
+10,M,58.00,Central,70.00,Central,Commerce,61.00,Comm&Mgmt,No,54.0,Mkt&Fin,52.21,Not Placed,0
+11,M,58.00,Central,61.00,Central,Commerce,60.00,Comm&Mgmt,Yes,62.0,Mkt&HR,60.85,Placed,260000
+12,M,69.60,Central,68.40,Central,Commerce,70.90,Comm&Mgmt,Yes,78.0,Mkt&HR,63.62,Placed,250000
+13,F,47.00,Central,55.00,Others,Science,65.00,Comm&Mgmt,No,62.0,Mkt&HR,65.04,Not Placed,0
+14,F,77.00,Central,87.00,Central,Commerce,59.00,Comm&Mgmt,No,68.0,Mkt&Fin,68.63,Placed,218000
+15,M,62.00,Central,47.00,Central,Commerce,50.00,Comm&Mgmt,No,76.0,Mkt&HR,54.96,Not Placed,0
+16,F,65.00,Central,75.00,Central,Commerce,69.00,Comm&Mgmt,Yes,72.0,Mkt&Fin,64.66,Placed,200000
+17,M,63.00,Central,66.20,Central,Commerce,65.60,Comm&Mgmt,Yes,60.0,Mkt&Fin,62.54,Placed,240000
+18,F,55.00,Central,67.00,Central,Commerce,64.00,Comm&Mgmt,No,60.0,Mkt&Fin,67.28,Not Placed,0
+19,F,63.00,Central,66.00,Central,Commerce,64.00,Comm&Mgmt,No,68.0,Mkt&HR,64.08,Not Placed,0
+20,M,60.00,Others,67.00,Others,Arts,70.00,Comm&Mgmt,Yes,50.0,Mkt&Fin,77.89,Placed,236000
+21,M,62.00,Others,65.00,Others,Commerce,66.00,Comm&Mgmt,No,86.0,Mkt&Fin,56.70,Placed,265000
+22,F,79.00,Others,76.00,Others,Commerce,85.00,Comm&Mgmt,No,95.0,Mkt&Fin,69.06,Placed,393000
+23,F,69.60,Central,60.80,Others,Commerce,77.00,Comm&Mgmt,No,55.0,Mkt&HR,62.35,Placed,360000
+24,F,77.40,Others,60.00,Others,Science,64.74,Sci&Tech,Yes,92.0,Mkt&Fin,63.62,Placed,300000
+25,M,76.50,Others,97.70,Others,Science,78.86,Sci&Tech,No,97.4,Mkt&Fin,74.01,Placed,360000
